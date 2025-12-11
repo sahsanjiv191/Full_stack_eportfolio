@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Development ePortfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1>Full Stack Development Journey </h1>
+            <button class="menu-toggle" id="menuToggle">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="main-container container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar" id="sidebar">
+            <h2>Portfolio Sections</h2>
+            <ul class="nav-list">
+                <li><a href="#intro" class="nav-link active" data-section="intro">Introduction</a></li>
+                <li><a href="#fullstack" class="nav-link" data-section="fullstack"> Full Stack Development</a></li>
+                <li><a href="#html" class="nav-link" data-section="html"> HTML</a></li>
+                <li><a href="#css" class="nav-link" data-section="css"> CSS</a></li>
+                <li><a href="#bootstrap" class="nav-link" data-section="bootstrap"> Bootstrap</a></li>
+                <li><a href="#javascript" class="nav-link" data-section="javascript"> JavaScript</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="content">
+            <!-- Introduction Section -->
+            <section id="intro" class="section active">
+                <h2>Welcome to My ePortfolio</h2>
+                <p>Hi! I'm a SANJIV KUMAR SAH, currently learning Full Stack Development. This portfolio documents my learning journey through various web technologies including HTML, CSS, Bootstrap, and JavaScript.</p>
+                
+                <div class="info-box">
+                    <p><strong>About this portfolio:</strong> Each section contains theoretical explanations along with practical demonstrations. I've created a progressive CV/profile project that evolves through each technology, showing how different tools build upon each other.</p>
+                </div>
+
+                <h3>What you'll find here:</h3>
+                <ul >
+                    <li> Explanation of Full Stack Development concepts with a login system architecture</li>
+                    <li> HTML basics demonstrated through a personal CV</li>
+                    <li> CSS styling enhancing the same CV</li>
+                    <li> Bootstrap framework implementation for responsive design</li>
+                    <li> JavaScript adding interactivity to the profile</li>
+                </ul>
+
+                <p class="highlight">Navigate through the sections using the sidebar menu to explore my work!</p>
+                <div class="github-section">
+                    <h3>GitHub Repository</h3>
+                    <a href="https://github.com/yourusername/fullstack-login-architecture" class="btn btn-github" target="_blank">
+                        <span>🔗</span> View Architecture Diagram on GitHub
+                    </a>
+                    <p class="small-text">Repository contains detailed architecture diagrams and code examples for the login system</p>
+                </div>
+            </section>
+
+            <!-- Full Stack Section -->
+            <section id="fullstack" class="section">
+                <h2>What is Full Stack Development?</h2>
+                
+                <h3>Theory Overview</h3>
+                <p>Full stack development refers to the practice of working on both the frontend (client-side) and backend (server-side) of web applications. A full stack developer has knowledge of:</p>
+
+                <div class="three-column-grid">
+                    <div class="card card-blue">
+                        <h4>Frontend</h4>
+                        <p>User interface and experience - HTML, CSS, JavaScript, React</p>
+                    </div>
+                    <div class="card card-green">
+                        <h4>Backend</h4>
+                        <p>Server logic and APIs - Node.js, Python, Java, databases</p>
+                    </div>
+                    <div class="card card-purple">
+                        <h4>Database</h4>
+                        <p>Data storage and retrieval - MySQL, MongoDB, PostgreSQL</p>
+                    </div>
+                </div>
+
+                <h3>Use Case: Login System Architecture</h3>
+                <p>Let me demonstrate how frontend, backend, and database work together in a typical login scenario:</p>
+
+                <div class="architecture-flow">
+                    <div class="flow-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>Frontend (Client Side)</h4>
+                            <p>User enters credentials in a login form built with HTML/CSS/JavaScript. The form validates input and sends data to backend via HTTP POST request.</p>
+                        </div>
+                    </div>
+                    <div class="flow-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>Backend (Server Side)</h4>
+                            <p>Server receives the request, validates credentials, queries the database, implements security (password hashing), and generates authentication token (JWT).</p>
+                        </div>
+                    </div>
+                    <div class="flow-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>Database</h4>
+                            <p>Stores user information securely. Backend queries database to verify username and hashed password match.</p>
+                        </div>
+                    </div>
+                    <div class="flow-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h4>Response Flow</h4>
+                            <p>Backend sends response to frontend with success/error message. Frontend updates UI accordingly - redirects to dashboard or shows error message.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="note-box">
+                    <p><strong>Key Concept:</strong> The three layers (Frontend, Backend, Database) communicate through APIs, typically REST or GraphQL. This separation allows for scalability and maintainability.</p>
+                </div>
+
+                <div class="github-section">
+                    <h3>GitHub Repository</h3>
+                    <a href="https://github.com/yourusername/fullstack-login-architecture" class="btn btn-github" target="_blank">
+                        <span>🔗</span> View Architecture Diagram on GitHub
+                    </a>
+                    <p class="small-text">Repository contains detailed architecture diagrams and code examples for the login system</p>
+                </div>
+            </section>
+
+            <!-- HTML Section -->
+            <section id="html" class="section">
+                <h2>HTML - HyperText Markup Language</h2>
+
+                <h3>Theory Overview</h3>
+                <p>HTML is the standard markup language for creating web pages. It describes the structure of a web page using elements and tags. HTML elements tell the browser how to display the content.</p>
+
+                <div class="card">
+                    <h4>Key HTML Concepts I've Learned:</h4>
+                    <ul>
+                        <li><strong>Semantic HTML:</strong> Using meaningful tags like &lt;header&gt;, &lt;nav&gt;, &lt;section&gt;, &lt;article&gt;</li>
+                        <li><strong>Document Structure:</strong> Understanding DOCTYPE, &lt;html&gt;, &lt;head&gt;, and &lt;body&gt;</li>
+                        <li><strong>Forms and Input:</strong> Creating interactive forms with various input types</li>
+                        <li><strong>Lists and Tables:</strong> Organizing data in structured formats</li>
+                        <li><strong>Links and Images:</strong> Connecting pages and embedding media</li>
+                    </ul>
+                </div>
+
+                <h3>Practical Demonstration: CV Profile in HTML</h3>
+                <p>I created a personal CV using pure HTML to demonstrate understanding of structure, semantic elements, and proper document organization. The CV includes sections for personal info, education, experience, skills, and contact details.</p>
+
+                <div class="demo-box">
+                    <h4>What this demonstrates:</h4>
+                    <ul>
+                        <li>• Proper HTML5 document structure</li>
+                        <li>• Use of semantic tags for better accessibility</li>
+                        <li>• Organizing content with headings, paragraphs, and lists</li>
+                        <li>• Creating a contact form with various input types</li>
+                        <li>• Understanding of HTML attributes and their purposes</li>
+                    </ul>
+                </div>
+
+                <div class="code-example">
+                    <h4>Code Example:</h4>
+     <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;Sanjiv kumar Sah-CV Profile&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Sanjiv Kumar Sah &lt;/h1&gt;
+  &lt;h2&gt;Personal Details&lt;/h2&gt;
+  &lt;p&gt;Email: sanjiv@example.com&lt;/p&gt;
+
+  &lt;h2&gt;Education&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;BSc(Hons) in Cyber Security and Digital Forensics &lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h2&gt;Skills&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;HTML, CSS, Bootstrap, JavaScript&lt;/li&gt;
+    &lt;li&gt;Python&lt;/li&gt;
+    &lt;li&gt;Full Stack Development&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+      </pre>
+                </div>
+
+                <div class="github-section">
+                    <h3>GitHub Repository</h3>
+                    <a href="https://sahsanjiv191.github.io/Full_stack_cv/" class="btn btn-github" target="cv">
+                        <span>🔗</span> View HTML CV Project
+                    </a>
+                    <p class="small-text">Complete HTML source code for my CV profile with detailed comments</p>
+                </div>
+            </section>
+
+            <!-- CSS Section -->
+            <section id="css" class="section">
+                <h2>CSS - Cascading Style Sheets</h2>
+
+                <h3>Theory Overview</h3>
+                <p>CSS is used to style and layout web pages. It controls colors, fonts, spacing, positioning, and responsive design. CSS works by selecting HTML elements and applying style rules to them.</p>
+
+                <div class="two-column-grid">
+                    <div class="card card-pink">
+                        <h4>Box Model</h4>
+                        <p>Understanding margin, border, padding, and content areas</p>
+                    </div>
+                    <div class="card card-blue">
+                        <h4>Selectors & Specificity</h4>
+                        <p>Targeting elements with classes, IDs, and combinators</p>
+                    </div>
+                    <div class="card card-green">
+                        <h4>Flexbox & Grid</h4>
+                        <p>Modern layout techniques for responsive designs</p>
+                    </div>
+                    <div class="card card-purple">
+                        <h4>Responsive Design</h4>
+                        <p>Media queries and mobile-first approach</p>
+                    </div>
+                </div>
+
+                <h3>Practical Demonstration: Enhanced CV with CSS</h3>
+                <p>I took the plain HTML CV and enhanced it with CSS styling to create a professional, visually appealing design. The styling includes custom colors, typography, layout improvements, and hover effects.</p>
+
+                <div class="demo-box gradient-box">
+                    <h4>CSS Features Implemented:</h4>
+                    <div class="feature-grid">
+                        <span>• Custom color scheme and typography</span>
+                        <span>• Flexbox for layout structure</span>
+                        <span>• Responsive design with media queries</span>
+                        <span>• Hover effects and transitions</span>
+                        <span>• Card-based design for sections</span>
+                        <span>• Custom styling for lists and links</span>
+                    </div>
+                </div>
+
+                <div class="code-example">
+                    <h4>CSS Code Example:</h4>
+                    <pre><pre>
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  padding: 20px;
+}
+
+h1 {
+  color: #2c3e50;
+  border-bottom: 2px solid #2c3e50;
+  padding-bottom: 5px;
+}
+
+ul li {
+  margin-bottom: 8px;
+}
+      </pre>
+    
+                </div>
+
+                <div class="github-section">
+                   
+                    </div>
+                   
+                </div>
+            </section>
+
+            <!-- Bootstrap Section -->
+            <section id="bootstrap" class="section">
+                <h2>Bootstrap Framework</h2>
+
+                <h3>Theory Overview</h3>
+                <p>Bootstrap is a powerful, mobile-first CSS framework that provides pre-built components and a responsive grid system. It helps developers build professional websites quickly without writing CSS from scratch.</p>
+
+                <div class="card">
+                    <h4>Why Bootstrap?</h4>
+                    <ul>
+                        <li><strong>Responsive Grid System:</strong> 12-column layout that adapts to all screen sizes</li>
+                        <li><strong>Pre-built Components:</strong> Navbars, cards, modals, forms ready to use</li>
+                        <li><strong>Consistency:</strong> Uniform design across the entire application</li>
+                        <li><strong>Browser Compatibility:</strong> Works across all modern browsers</li>
+                        <li><strong>Customizable:</strong> Can override default styles with custom CSS</li>
+                    </ul>
+                </div>
+
+                <h3>Practical Demonstration: Bootstrap CV Portfolio</h3>
+                <p>I rebuilt my CV using Bootstrap's grid system and components. This version is fully responsive, includes a navigation bar, uses Bootstrap cards for sections, and implements their form components for the contact section.</p>
+
+                <div class="demo-box">
+                    <h4>Bootstrap Features Used:</h4>
+                    <div class="bootstrap-features">
+                        <div class="feature-item">
+                            <code>navbar</code>
+                            <span>Fixed top navigation with smooth scroll</span>
+                        </div>
+                        <div class="feature-item">
+                            <code>container</code>
+                            <span>Responsive centered layout</span>
+                        </div>
+                        <div class="feature-item">
+                            <code>row/col</code>
+                            <span>Grid system for responsive columns</span>
+                        </div>
+                        <div class="feature-item">
+                            <code>card</code>
+                            <span>Clean section containers with shadows</span>
+                        </div>
+                        <div class="feature-item">
+                            <code>btn</code>
+                            <span>Styled buttons with hover states</span>
+                        </div>
+                        <div class="feature-item">
+                            <code>badge</code>
+                            <span>Skill tags with colors</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="code-example">
+                    <h4>Bootstrap Grid Example:</h4>
+                    <pre><code>&lt;div class="container"&gt;
+  &lt;div class="row"&gt;
+    &lt;div class="col-md-8"&gt;
+      &lt;div class="card mb-4"&gt;
+        &lt;div class="card-body"&gt;
+          &lt;h3 class="card-title"&gt;About Me&lt;/h3&gt;
+          &lt;p class="card-text"&gt;Full stack developer...&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class="col-md-4"&gt;
+      &lt;div class="card"&gt;
+        &lt;div class="card-body"&gt;
+          &lt;h4&gt;Skills&lt;/h4&gt;
+          &lt;span class="badge bg-primary"&gt;HTML&lt;/span&gt;
+          &lt;span class="badge bg-success"&gt;CSS&lt;/span&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+
+                <div class="github-section">
+                    
+                   
+                   
+                </div>
+            </section>
+
+            <!-- JavaScript Section -->
+            <section id="javascript" class="section">
+                <h2>JavaScript - Adding Interactivity</h2>
+
+                <h3>Theory Overview</h3>
+                <p>JavaScript is a programming language that adds interactivity to web pages. It can manipulate HTML/CSS, respond to user events, validate forms, create animations, and communicate with servers (APIs).</p>
+
+                <div class="two-column-grid">
+                    <div class="card card-yellow">
+                        <h4>DOM Manipulation</h4>
+                        <p>Selecting and modifying HTML elements dynamically</p>
+                    </div>
+                    <div class="card card-red">
+                        <h4>Event Handling</h4>
+                        <p>Responding to clicks, inputs, and user interactions</p>
+                    </div>
+                    <div class="card card-blue">
+                        <h4>Functions & Variables</h4>
+                        <p>Core programming concepts and logic</p>
+                    </div>
+                    <div class="card card-green">
+                        <h4>Form Validation</h4>
+                        <p>Checking user input before submission</p>
+                    </div>
+                </div>
+
+                <h3>Practical Demonstration: Interactive CV Features</h3>
+                <p>I added JavaScript functionality to my CV to make it interactive. Features include form validation, a skills filter, smooth scrolling, a theme toggle (dark/light mode), and dynamic content loading.</p>
+
+                <div class="demo-box">
+                    <h4>JavaScript Features Implemented:</h4>
+                    <ul>
+                        <li>Real-time form validation with error messages</li>
+                        <li>Skills filter to show/hide specific skill categories</li>
+                        <li>Smooth scroll navigation between sections</li>
+                        <li>Dark/Light theme toggle with localStorage</li>
+                        <li>Dynamic content updates without page reload</li>
+                        <li>Interactive project showcase with modal popups</li>
+                    </ul>
+                </div>
+
+                <h3>Try It: Interactive Demo</h3>
+                <div class="interactive-demo">
+                    <div class="demo-input-section">
+                        <label for="demoName">Enter your name:</label>
+                        <input type="text" id="demoName" placeholder="Your name here...">
+                        <button id="greetBtn" class="btn btn-primary">Greet Me!</button>
+                    </div>
+                    <div id="greetingOutput" class="greeting-output"></div>
+                </div>
+
+                <div class="code-example">
+                    <h4>JavaScript Code Example:</h4>
+                    <pre><code>// Form validation example
+function validateContactForm() {
+  const email = document.getElementById('email').value;
+  const message = document.getElementById('message').value;
+  
+  if (!email.includes('@')) {
+    showError('Please enter a valid email');
+    return false;
+  }
+  
+  if (message.length < 10) {
+    showError('Message must be at least 10 characters');
+    return false;
+  }
+  
+  showSuccess('Message sent successfully!');
+  return true;
+}
+
+// Theme toggle functionality
+function toggleTheme() {
+  document.body.classList.toggle('dark-theme');
+  const theme = document.body.classList.contains('dark-theme') 
+    ? 'dark' : 'light';
+  localStorage.setItem('theme', theme);
+}</code></pre>
+                </div>
+
+                <div class="github-section">
+                    
+                    
+                    </div>
+                   
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <h1>ePortfolio </h1>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
